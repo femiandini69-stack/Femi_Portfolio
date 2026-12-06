@@ -1,161 +1,457 @@
-```html
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Femi Aulia Andini | Portfolio</title>
+    <meta name="description" content="Portofolio Femi Aulia Andini, mahasiswa Teknologi Informasi yang tertarik pada pengembangan website, aplikasi, dan teknologi digital.">
 
+    <title>Femi Aulia Andini | Portofolio</title>
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- CSS -->
     <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
+
 <body>
 
+    <!-- NAVBAR -->
     <header class="navbar">
-        <a href="#home" class="logo">Femi Aulia Andini<span>.</span></a>
+        <a href="#home" class="logo">
+            FEMI AULIA ANDINI<span></span>
+        </a>
 
         <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#projects">Projects</a>
-            <a href="#skills">Skills</a>
-            <a href="#contact">Contact</a>
+            <a href="#home">Beranda</a>
+            <a href="#about">Tentang Saya</a>
+            <a href="#projects">Proyek</a>
+            <a href="#skills">Keahlian</a>
+            <a href="#contact">Kontak</a>
         </nav>
     </header>
 
-    <main>
-        <section class="hero" id="home">
-            <div class="hero-content">
-                <p class="greeting">HELLO, WELCOME TO MY PORTFOLIO</p>
 
-                <h1>Hi, I'm <span>Femi Aulia Andini.</span></h1>
+    <!-- HOME -->
+    <section class="hero" id="home">
 
-                <h2>Information Technology Student</h2>
+        <div class="hero-content">
+            <p class="greeting">SELAMAT DATANG DI PORTOFOLIO SAYA</p>
 
-                <p class="description">
-                    I am an Information Technology student who is interested
-                    in web development, mobile applications, and technology.
-                    I enjoy learning, creating, and developing digital solutions.
-                </p>
+            <h1>
+                Hai, saya <span>Femi Aulia Andini.</span>
+            </h1>
 
-                <div class="hero-buttons">
-                    <a href="#projects" class="btn-primary">View My Work</a>
-                    <a href="#contact" class="btn-outline">Contact Me</a>
-                </div>
+            <h2>Mahasiswa Teknologi Informasi</h2>
 
-                <div class="social-links">
-                    <a href="https://github.com/femiandini69-stack" target="_blank">GitHub</a>
-                    <a href="https://www.instagram.com/pemii.an/" target="_blank">Instagram</a>
-                    <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
-                </div>
-            </div>
-
-            <div class="hero-image">
-                <img src="{{ url_for('static', filename='images/profile.jpg') }}" alt="Foto Femi Aulia Andini">
-                <div class="image-decoration"></div>
-            </div>
-        </section>
-
-        <section class="about section" id="about">
-            <p class="section-label">GET TO KNOW ME</p>
-            <h2>About <span>Me</span></h2>
-
-            <p>
-                My name is Femi Aulia Andini, an Information Technology student
-                at Universitas Islam Negeri Salatiga. I have an interest in
-                developing websites and digital applications. I continuously
-                improve my skills through learning and working on various projects.
+            <p class="description">
+                Saya merupakan mahasiswa Teknologi Informasi yang memiliki
+                minat dalam bidang pengembangan website, aplikasi mobile,
+                dan teknologi digital. Saya senang mempelajari hal baru,
+                mengembangkan keterampilan, serta menciptakan solusi digital
+                yang kreatif dan bermanfaat.
             </p>
-        </section>
 
-        <section class="projects section" id="projects">
-            <p class="section-label">MY RECENT WORK</p>
-            <h2>Featured <span>Projects</span></h2>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn-primary">Lihat Proyek</a>
+                <a href="#contact" class="btn-outline">Hubungi Saya</a>
+            </div>
+
+            <div class="social-links">
+                <a href="https://github.com/femiandini69-stack" target="_blank" rel="noopener noreferrer">GitHub</a>
+
+                <a href="https://www.instagram.com/pemii.an/" target="_blank" rel="noopener noreferrer">Instagram</a>
+
+                <a href="https://www.linkedin.com/search/results/people/?keywords=Femi%20Aulia%20Andini" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+
+                <a href="https://wa.me/6285729482212?text=Halo%20Femi,%20saya%20tertarik%20untuk%20menghubungi%20Anda." target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="{{ url_for('static', filename='images/profile.jpg') }}"
+                alt="Foto Femi Aulia Andini"
+            >
+
+            <div class="image-decoration"></div>
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="about section" id="about">
+
+        <p class="section-label">TENTANG SAYA</p>
+
+        <h2>Tentang <span>Saya</span></h2>
+
+        <p>
+            Halo! Saya Femi Aulia Andini, mahasiswa Program Studi
+            Teknologi Informasi di Universitas Islam Negeri Salatiga.
+            Saya memiliki ketertarikan pada bidang Web Development,
+            Mobile Development, dan teknologi digital. Saya senang
+            mengeksplorasi ide baru, mempelajari teknologi, serta
+            mengembangkan berbagai proyek untuk meningkatkan kemampuan
+            dan pengalaman. Saya percaya bahwa setiap proses merupakan
+            kesempatan untuk terus belajar, berkembang, dan menghasilkan
+            karya digital yang bermanfaat.
+        </p>
+
+    </section>
+
+
+    <!-- PROJECTS -->
+    <section class="projects section" id="projects">
+
+        <p class="section-label">PROYEK SAYA</p>
+
+        <h2>Proyek <span>Saya</span></h2>
+
+
+        <!-- PROYEK PRIBADI -->
+        <div class="project-category">
+
+            <div class="category-heading">
+                <h3>Proyek Pribadi</h3>
+                <p>
+                    Proyek yang saya kerjakan dan kembangkan secara mandiri.
+                </p>
+            </div>
 
             <div class="project-grid">
+
+                <!-- SIMOBISKRIP -->
                 <article class="project-card">
                     <h3>SIMOBISKRIP</h3>
+
                     <p>
-                        A web-based thesis monitoring dashboard to help students
-                        manage guidance activities and revision progress.
+                        Dashboard monitoring skripsi berbasis web untuk
+                        membantu mahasiswa memantau aktivitas bimbingan,
+                        mengelola revisi, dan melihat perkembangan
+                        penyelesaian skripsi.
                     </p>
+
                     <span>HTML · CSS · JavaScript</span>
+
+                    <a
+                        href="https://github.com/femiandini69-stack/monitoring_skripsi"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link"
+                    >
+                        Lihat di GitHub →
+                    </a>
                 </article>
 
+
+                <!-- COFFEE APP -->
+                <article class="project-card">
+                    <h3>Coffee App</h3>
+
+                    <p>
+                        Aplikasi bertema kopi yang dirancang untuk
+                        menghadirkan pengalaman digital dalam menjelajahi
+                        produk dan informasi seputar kopi.
+                    </p>
+
+                    <a
+                        href="https://github.com/femiandini69-stack/femicoffe"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link"
+                    >
+                        Lihat di GitHub →
+                    </a>
+                </article>
+
+
+                <!-- BUKU TAMU -->
+                <article class="project-card">
+                    <h3>Buku Tamu</h3>
+
+                    <p>
+                        Aplikasi buku tamu digital untuk mempermudah
+                        pencatatan dan pengelolaan informasi pengunjung.
+                    </p>
+
+                    <a
+                        href="https://github.com/femiandini69-stack/Buku_Tamu"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link"
+                    >
+                        Lihat di GitHub →
+                    </a>
+                </article>
+
+
+                <!-- INTEGRASI SISTEM -->
+                <article class="project-card">
+                    <h3>Integrasi Sistem</h3>
+
+                    <p>
+                        Proyek perkuliahan yang berfokus pada penerapan
+                        konsep integrasi sistem untuk menghubungkan
+                        berbagai komponen aplikasi.
+                    </p>
+
+                    <a
+                        href="https://github.com/femiandini69-stack/Tugas1_Integrasi_Sistem"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link"
+                    >
+                        Lihat di GitHub →
+                    </a>
+                </article>
+
+
+                <!-- MANAJEMEN TUGAS HARIAN -->
+                <article class="project-card">
+                    <h3>Manajemen Tugas Harian</h3>
+
+                    <p>
+                        Aplikasi pengelolaan tugas untuk membantu pengguna
+                        mencatat aktivitas, mengatur prioritas, dan
+                        memantau penyelesaian pekerjaan.
+                    </p>
+
+                    <a
+                        href="https://github.com/femiandini69-stack/Manajemen-Tugas-Harian"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link"
+                    >
+                        Lihat di GitHub →
+                    </a>
+                </article>
+
+            </div>
+        </div>
+
+
+        <!-- PROYEK TIM -->
+        <div class="project-category">
+
+            <div class="category-heading">
+                <h3>Proyek Tim</h3>
+                <p>
+                    Proyek yang dikembangkan melalui kolaborasi bersama tim.
+                </p>
+            </div>
+
+            <div class="project-grid">
+
+                <!-- PRESENSI PEGAWAI -->
+                <article class="project-card">
+                    <h3>Sistem Presensi Pegawai</h3>
+
+                    <p>
+                        Aplikasi berbasis web untuk membantu pencatatan
+                        dan pengelolaan kehadiran pegawai secara terstruktur.
+                    </p>
+
+                    <span>Laravel · MySQL · Bootstrap</span>
+
+                    <a
+                        href="https://github.com/femiandini69-stack/Presensi_Pegawai"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link"
+                    >
+                        Lihat di GitHub →
+                    </a>
+                </article>
+
+
+                <!-- MY NOTES -->
+                <article class="project-card">
+                    <h3>My Notes</h3>
+
+                    <p>
+                        Aplikasi pencatatan digital untuk membantu pengguna
+                        menyimpan, mengelola, dan mengatur catatan.
+                    </p>
+
+                    <a
+                        href="https://github.com/femiandini69-stack/uas-mynotes"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link"
+                    >
+                        Lihat di GitHub →
+                    </a>
+                </article>
+
+
+                <!-- STOK BARANG -->
+                <article class="project-card">
+                    <h3>Stok Barang</h3>
+
+                    <p>
+                        Aplikasi pengelolaan inventaris untuk mendukung
+                        pencatatan barang, pemantauan stok, dan
+                        pengelolaan persediaan.
+                    </p>
+                </article>
+
+
+                <!-- MUTASI MAHASISWA -->
+                <article class="project-card">
+                    <h3>Mutasi dan Pengeluaran Mahasiswa</h3>
+
+                    <p>
+                        Aplikasi untuk mendukung pengelolaan data mutasi
+                        mahasiswa serta pencatatan pengeluaran.
+                    </p>
+
+                    <a
+                        href="https://github.com/femiandini69-stack/Mutasi_Mahasigma"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link"
+                    >
+                        Lihat di GitHub →
+                    </a>
+                </article>
+
+
+                <!-- KATALOG FAST FOOD -->
+                <article class="project-card">
+                    <h3>Katalog Fast Food</h3>
+
+                    <p>
+                        Website katalog makanan cepat saji yang menyajikan
+                        informasi produk melalui tampilan visual yang
+                        menarik dan informatif.
+                    </p>
+                </article>
+
+
+                <!-- MATERNALCARE PREDICT -->
                 <article class="project-card">
                     <h3>MaternalCare Predict</h3>
+
                     <p>
-                        A maternal health risk prediction application using
-                        machine learning.
+                        Aplikasi prediksi risiko kesehatan ibu hamil
+                        menggunakan machine learning untuk membantu
+                        mengelompokkan tingkat risiko kesehatan.
                     </p>
+
                     <span>Python · Flask · Machine Learning</span>
                 </article>
 
-                <article class="project-card">
-                    <h3>Employee Attendance System</h3>
-                    <p>
-                        A web-based application for managing employee attendance.
-                    </p>
-                    <span>Laravel · MySQL · Bootstrap</span>
-                </article>
             </div>
-        </section>
+        </div>
 
-        <section class="skills section" id="skills">
-            <p class="section-label">WHAT I WORK WITH</p>
-            <h2>My <span>Skills</span></h2>
+    </section>
 
-            <div class="skills-list">
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>JavaScript</span>
-                <span>Python</span>
-                <span>PHP</span>
-                <span>Laravel</span>
-                <span>MySQL</span>
-                <span>Figma</span>
+
+    <!-- SKILLS -->
+    <section class="skills section" id="skills">
+
+        <p class="section-label">KEAHLIAN SAYA</p>
+
+        <h2>Keahlian <span>Saya</span></h2>
+
+        <div class="skills-list">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Python</span>
+            <span>PHP</span>
+            <span>Laravel</span>
+            <span>MySQL</span>
+            <span>Figma</span>
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="contact section" id="contact">
+
+        <p class="section-label">HUBUNGI SAYA</p>
+
+        <h2>Hubungi <span>Saya</span></h2>
+
+        <p>
+            Tertarik untuk berkolaborasi, berdiskusi, atau memiliki
+            ide proyek menarik? Saya terbuka untuk bertukar pikiran,
+            berbagi pengalaman, dan menjalin koneksi baru.
+        </p>
+
+        <form id="contactForm">
+
+            <div class="form-group">
+                <label for="name">Nama</label>
+
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Masukkan nama Anda"
+                    required
+                >
             </div>
-        </section>
 
-        <section class="contact section" id="contact">
-            <p class="section-label">LET'S CONNECT</p>
-            <h2>Get In <span>Touch</span></h2>
 
-            <p>
-                Have a project or opportunity in mind?
-                Feel free to send me a message.
-            </p>
+            <div class="form-group">
+                <label for="email">Email</label>
 
-            <form id="contactForm">
-                <div class="form-group">
-                    <label for="name">Your Name</label>
-                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
-                </div>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Masukkan email Anda"
+                    required
+                >
+            </div>
 
-                <div class="form-group">
-                    <label for="email">Your Email</label>
-                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
-                </div>
 
-                <div class="form-group">
-                    <label for="message">Your Message</label>
-                    <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
-                </div>
+            <div class="form-group">
+                <label for="message">Pesan</label>
 
-                <button type="submit" class="btn-primary">Send Message</button>
-                <p id="formStatus"></p>
-            </form>
-        </section>
-    </main>
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    placeholder="Tuliskan pesan Anda..."
+                    required
+                ></textarea>
+            </div>
 
+
+            <button type="submit" class="btn-primary">
+                Kirim Pesan
+            </button>
+
+            <p id="formStatus" role="status" aria-live="polite"></p>
+
+        </form>
+
+    </section>
+
+
+    <!-- FOOTER -->
     <footer>
-        <p>© 2026 Femi Aulia Andini. All Rights Reserved.</p>
-        <p>Universitas Islam Negeri Salatiga · NIM 43050240005</p>
+        <p>
+            &copy; 2026 Femi Aulia Andini. Teknologi Informasi.
+        </p>
     </footer>
 
+
+    <!-- JAVASCRIPT -->
     <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
 </body>
 </html>

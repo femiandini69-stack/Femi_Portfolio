@@ -1,3 +1,4 @@
+
 :root {
     --navy: #314b6e;
     --blue: #607ea2;
@@ -35,6 +36,9 @@ a {
     align-items: center;
     justify-content: space-between;
     background: var(--cream);
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
 .logo {
@@ -72,6 +76,7 @@ a {
     align-items: center;
     justify-content: space-between;
     gap: 60px;
+    scroll-margin-top: 80px;
 }
 
 .hero-content {
@@ -152,16 +157,19 @@ a {
     color: var(--white);
 }
 
+/* SOCIAL LINKS */
 .social-links {
     display: flex;
     gap: 25px;
     margin-top: 35px;
+    flex-wrap: wrap;
 }
 
 .social-links a {
     font-size: 13px;
     font-weight: 600;
     color: var(--blue);
+    transition: 0.3s;
 }
 
 .social-links a:hover {
@@ -198,6 +206,7 @@ a {
 /* GENERAL SECTION */
 .section {
     padding: 95px 9%;
+    scroll-margin-top: 75px;
 }
 
 .section h2 {
@@ -218,16 +227,33 @@ a {
     font-size: 15px;
 }
 
+
 /* PROJECTS */
 .projects {
     background: var(--cream);
+}
+
+.project-category {
+    margin-top: 45px;
+}
+
+.category-heading h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    color: var(--navy);
+    margin-bottom: 5px;
+}
+
+.category-heading p {
+    color: #697586;
+    font-size: 14px;
 }
 
 .project-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 22px;
-    margin-top: 35px;
+    margin-top: 25px;
 }
 
 .project-card {
@@ -236,10 +262,13 @@ a {
     border: 1px solid #e7e4e0;
     border-top: 3px solid var(--blue);
     transition: 0.3s;
+    display: flex;
+    flex-direction: column;
 }
 
 .project-card:hover {
     transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(49, 75, 110, 0.08);
 }
 
 .project-card h3 {
@@ -259,6 +288,7 @@ a {
     font-size: 11px;
     font-weight: 600;
     color: var(--blue);
+    margin-top: auto;
 }
 
 /* SKILLS */
@@ -280,6 +310,12 @@ a {
     border: 1px solid #e6e0da;
     font-size: 13px;
     font-weight: 600;
+    transition: 0.3s;
+}
+
+.skills-list span:hover {
+    background: var(--navy);
+    color: var(--white);
 }
 
 /* CONTACT */
@@ -291,6 +327,7 @@ a {
     color: #697586;
     font-size: 14px;
     margin-bottom: 30px;
+    max-width: 650px;
 }
 
 #contactForm {
@@ -319,6 +356,7 @@ a {
     font-size: 14px;
     color: var(--text);
     outline: none;
+    border-radius: 3px;
 }
 
 .form-group input:focus,
@@ -328,6 +366,17 @@ a {
 
 .form-group textarea {
     resize: vertical;
+}
+
+#contactForm button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#formStatus {
+    margin-top: 15px;
+    font-size: 13px;
+    font-weight: 600;
 }
 
 /* FOOTER */
@@ -343,7 +392,7 @@ footer p {
     opacity: 0.85;
 }
 
-/* RESPONSIVE */
+/* RESPONSIVE TABLET */
 @media (max-width: 900px) {
     .hero {
         gap: 35px;
@@ -359,6 +408,7 @@ footer p {
     }
 }
 
+/* RESPONSIVE MOBILE */
 @media (max-width: 650px) {
     .navbar {
         padding: 20px 6%;
@@ -372,10 +422,15 @@ footer p {
         justify-content: center;
     }
 
+    .navbar nav a {
+        font-size: 12px;
+    }
+
     .hero {
         padding: 60px 7%;
         flex-direction: column-reverse;
         align-items: flex-start;
+        min-height: auto;
     }
 
     .hero-image {
@@ -389,8 +444,16 @@ footer p {
         font-size: 39px;
     }
 
+    .hero-content {
+        width: 100%;
+    }
+
     .section {
         padding: 65px 7%;
+    }
+
+    .section h2 {
+        font-size: 32px;
     }
 
     .project-grid {
@@ -398,6 +461,44 @@ footer p {
     }
 
     .social-links {
-        flex-wrap: wrap;
+        gap: 15px;
     }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 380px) {
+    .navbar nav {
+        gap: 10px;
+    }
+
+    .navbar nav a {
+        font-size: 11px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-image {
+        width: 220px;
+        height: 280px;
+    }
+}
+ 
+
+/* PROJECT GITHUB LINK */
+.project-link {
+    display: inline-block;
+    width: fit-content;
+    margin-top: 15px;
+    color: var(--blue);
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.project-link:hover {
+    color: var(--navy);
+    transform: translateX(5px);
 }

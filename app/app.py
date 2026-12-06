@@ -1,9 +1,12 @@
+
 from flask import Flask, render_template, request, jsonify
 import mysql.connector
-import os
-import time
 
-app = Flask(__name__, static_folder="static", template_folder="templates")
+app = Flask(
+    __name__,
+    static_folder="static",
+    template_folder="templates"
+)
 
 # Konfigurasi database
 DB_CONFIG = {
@@ -14,7 +17,7 @@ DB_CONFIG = {
 }
 
 
-# Menghubungkan ke MySQL
+# Koneksi database
 def get_db_connection():
     return mysql.connector.connect(**DB_CONFIG)
 
@@ -25,7 +28,7 @@ def home():
     return render_template("index.html")
 
 
-# Menerima pesan dari form kontak
+# Formulir kontak
 @app.route("/contact", methods=["POST"])
 def contact():
     data = request.get_json(silent=True) or {}
@@ -36,7 +39,7 @@ def contact():
 
     if not name or not email or not message:
         return jsonify({
-            "message": "All fields are required."
+            "message": "Mohon lengkapi semua kolom."
         }), 400
 
     connection = None
@@ -55,14 +58,14 @@ def contact():
         connection.commit()
 
         return jsonify({
-            "message": "Your message has been saved successfully!"
+            "message": "Pesan berhasil disimpan. Terima kasih!"
         }), 201
 
     except mysql.connector.Error as error:
         app.logger.error("Database error: %s", error)
 
         return jsonify({
-            "message": "Unable to save your message. Please try again."
+            "message": "Pesan gagal disimpan. Silakan coba kembali."
         }), 500
 
     finally:
@@ -76,8 +79,14 @@ def contact():
 # Pemeriksaan server
 @app.route("/health")
 def health():
-    return jsonify({"status": "running"}), 200
+    return jsonify({
+        "status": "Berjalan"
+    }), 200
 
 
 if __name__ == "__main__":
-    app.run(host="0.0.0.0", port=5000, debug=False)
+    app.run(
+        host="0.0.0.0",
+        port=5000,
+        debug=False
+    )
