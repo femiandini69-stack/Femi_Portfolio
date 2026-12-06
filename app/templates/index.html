@@ -1,0 +1,161 @@
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Femi Aulia Andini | Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="#home" class="logo">Femi Aulia Andini<span>.</span></a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="greeting">HELLO, WELCOME TO MY PORTFOLIO</p>
+
+                <h1>Hi, I'm <span>Femi Aulia Andini.</span></h1>
+
+                <h2>Information Technology Student</h2>
+
+                <p class="description">
+                    I am an Information Technology student who is interested
+                    in web development, mobile applications, and technology.
+                    I enjoy learning, creating, and developing digital solutions.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn-primary">View My Work</a>
+                    <a href="#contact" class="btn-outline">Contact Me</a>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://github.com/femiandini69-stack" target="_blank">GitHub</a>
+                    <a href="https://www.instagram.com/pemii.an/" target="_blank">Instagram</a>
+                    <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img src="{{ url_for('static', filename='images/profile.jpg') }}" alt="Foto Femi Aulia Andini">
+                <div class="image-decoration"></div>
+            </div>
+        </section>
+
+        <section class="about section" id="about">
+            <p class="section-label">GET TO KNOW ME</p>
+            <h2>About <span>Me</span></h2>
+
+            <p>
+                My name is Femi Aulia Andini, an Information Technology student
+                at Universitas Islam Negeri Salatiga. I have an interest in
+                developing websites and digital applications. I continuously
+                improve my skills through learning and working on various projects.
+            </p>
+        </section>
+
+        <section class="projects section" id="projects">
+            <p class="section-label">MY RECENT WORK</p>
+            <h2>Featured <span>Projects</span></h2>
+
+            <div class="project-grid">
+                <article class="project-card">
+                    <h3>SIMOBISKRIP</h3>
+                    <p>
+                        A web-based thesis monitoring dashboard to help students
+                        manage guidance activities and revision progress.
+                    </p>
+                    <span>HTML · CSS · JavaScript</span>
+                </article>
+
+                <article class="project-card">
+                    <h3>MaternalCare Predict</h3>
+                    <p>
+                        A maternal health risk prediction application using
+                        machine learning.
+                    </p>
+                    <span>Python · Flask · Machine Learning</span>
+                </article>
+
+                <article class="project-card">
+                    <h3>Employee Attendance System</h3>
+                    <p>
+                        A web-based application for managing employee attendance.
+                    </p>
+                    <span>Laravel · MySQL · Bootstrap</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="skills section" id="skills">
+            <p class="section-label">WHAT I WORK WITH</p>
+            <h2>My <span>Skills</span></h2>
+
+            <div class="skills-list">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Python</span>
+                <span>PHP</span>
+                <span>Laravel</span>
+                <span>MySQL</span>
+                <span>Figma</span>
+            </div>
+        </section>
+
+        <section class="contact section" id="contact">
+            <p class="section-label">LET'S CONNECT</p>
+            <h2>Get In <span>Touch</span></h2>
+
+            <p>
+                Have a project or opportunity in mind?
+                Feel free to send me a message.
+            </p>
+
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-primary">Send Message</button>
+                <p id="formStatus"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Femi Aulia Andini. All Rights Reserved.</p>
+        <p>Universitas Islam Negeri Salatiga · NIM 43050240005</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
